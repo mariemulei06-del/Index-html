@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Favorite Hobby</title>
+</head>
+<body>
+
+    <h1>Photography: Capturing Moments</h1>
+
+    <p>My favorite hobby is photography. I love exploring the outdoors and 
+    finding unique perspectives on everyday life. It allows me to freeze a 
+    moment in time and share how I see the world with others.</p>
+
+    <h3>Why I Love Photography:</h3>
+    <ul>
+        <li>It encourages creativity.</li>
+        <li>It helps me appreciate nature.</li>
+        <li>It creates lasting memories.</li>
+    </ul>
+
+    <h3>Example of a Great Shot:</h3>
+    <!-- Replace 'image.jpg' with an actual image link or file path -->
+    <img src="https://placeholder.com" alt="Sample Photography Image" width="300">
+
+    <p>To learn more about photography tips, visit 
+        <a href="https://nationalgeographic.com" target="_blank">National Geographic</a>.
+    </p>
+
+</body>
+</html
